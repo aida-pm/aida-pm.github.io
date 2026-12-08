@@ -1,0 +1,13 @@
+# type: Oral / Poster / Invited / Teaching.  slides: link or /assets/slides/file.pdf (optional)
+- title: "Title of your talk"
+  event: "Conference or seminar name"
+  location: "City, Country"
+  date: 2025-06-10
+  type: Oral
+  slides: ""
+- title: "Title of a poster"
+  event: "Another event"
+  location: "Barcelona, Spain"
+  date: 2023-09-14
+  type: Poster
+  slides: ""

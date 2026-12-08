@@ -1,36 +1,44 @@
----
----
-
-<!doctype html>
-{% include copyright.html %}
-<html lang="{{ site.locale | replace: "_", "-" | default: "en" }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}" dir="{% if site.rtl %}rtl{% else %}ltr{% endif %}">
-    {% include_cached skip-links.html %}
-    {% include_cached masthead.html %}
-
-    <div class="initial-content">
-      {{ content }}
-      {% include after-content.html %}
-    </div>
-
-    {% if site.search == true %}
-      <div class="search-content">
-        {% include_cached search/search_form.html %}
-      </div>
-    {% endif %}
-
-    <div id="footer" class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include_cached footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+  {% feed_meta %}
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav>
+    {% assign nav = "Home|/,Research|/research/,Talks|/talks/,Blog|/blog/" | split: "," %}
+    {% for item in nav %}{% assign p = item | split: "|" %}
+    <a href="{{ p[1] | relative_url }}"{% if page.url == p[1] or page.url contains p[1] and p[1] != "/" %} class="active"{% endif %}>{{ p[0] }}</a>
+    {% endfor %}
+    <button id="toggle" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+  </nav>
+</header>
+<main>{{ content }}</main>
+<footer class="site-footer">
+  <span>© {{ 'now' | date: '%Y' }} {{ site.title }}</span>
+  <span>
+    <a href="mailto:{{ site.email }}">Email</a> ·
+    <a href="https://orcid.org/{{ site.orcid }}">ORCID</a> ·
+    <a href="{{ site.linkedin }}">LinkedIn</a>
+    {% if site.google_scholar %}· <a href="{{ site.google_scholar }}">Scholar</a>{% endif %}
+    {% if site.github %}· <a href="{{ site.github }}">GitHub</a>{% endif %}
+  </span>
+</footer>
+<script>
+document.getElementById('toggle').onclick=function(){
+  var d=document.documentElement,cur=d.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  var n=cur==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n);}catch(e){}
+};
+</script>
+</body>
 </html>

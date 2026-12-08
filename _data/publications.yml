@@ -1,0 +1,19 @@
+# One entry per paper. featured: true -> shown on the home page.
+# Replace these placeholders with your real papers (keep "Perramon-Malavez A" so it gets bolded).
+- title: "Title of your most important paper"
+  authors: "Perramon-Malavez A, Co-author B, Co-author C"
+  venue: "Journal Name"
+  year: 2024
+  doi: "10.0000/placeholder"
+  featured: true
+- title: "Title of your second paper"
+  authors: "Perramon-Malavez A, Co-author B"
+  venue: "Journal Name"
+  year: 2023
+  doi: "10.0000/placeholder2"
+  featured: true
+- title: "An older paper"
+  authors: "Perramon-Malavez A, et al."
+  venue: "Journal Name"
+  year: 2022
+  doi: "10.0000/placeholder3"

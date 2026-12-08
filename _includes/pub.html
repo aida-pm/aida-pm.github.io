@@ -1,0 +1,7 @@
+<article class="pub">
+  <h3>{{ include.p.title }}</h3>
+  <p class="pub-meta">{{ include.p.authors | replace: "Perramon-Malavez A", "<strong>Perramon-Malavez A</strong>" }}</p>
+  <p class="pub-meta"><em>{{ include.p.venue }}</em>, {{ include.p.year }}
+    {% if include.p.doi %}· <a href="https://doi.org/{{ include.p.doi }}">DOI</a>{% endif %}
+    {% if include.p.pdf %}· <a href="{{ include.p.pdf }}">PDF</a>{% endif %}</p>
+</article>
