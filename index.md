@@ -31,8 +31,8 @@ I love science communication, teaching and writing. Outside the office I usually
 ## Academic background
 
 <ul class="timeline">
-  <li><span class="when">2024 – now</span><span><strong>Postdoctoral researcher</strong>, Erasmus MC, Rotterdam</span></li>
-  <li><span class="when">2020 – 2024</span><span><strong>PhD, Applied and Computational Physics</strong>, UPC Barcelona (BIOCOM-SC)</span></li>
+  <li><span class="when">2025 – now</span><span><strong>Postdoctoral researcher</strong>, Erasmus MC, Rotterdam</span></li>
+  <li><span class="when">2020 – 2025</span><span><strong>PhD, Applied and Computational Physics</strong>, UPC Barcelona (BIOCOM-SC). Supervisors: Clara Prats and Antoni Soriano-Arandes; defended July 2025</span></li>
   <li><span class="when">Before</span><span><strong>Degree in Physics Engineering</strong>, UPC Barcelona</span></li>
 </ul>
 

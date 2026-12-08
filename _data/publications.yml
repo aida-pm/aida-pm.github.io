@@ -1,19 +1,105 @@
-# One entry per paper. featured: true -> shown on the home page.
-# Replace these placeholders with your real papers (keep "Perramon-Malavez A" so it gets bolded).
-- title: "Title of your most important paper"
-  authors: "Perramon-Malavez A, Co-author B, Co-author C"
-  venue: "Journal Name"
+# Auto-filled from PubMed. featured: true -> shown on the home page. Add papers not in PubMed by hand.
+- title: "Patterns in the dynamics of respiratory viruses after the COVID-19 pandemic: an observational, retrospective study using sentinel surveillance network data, Catalonia, 2022 to 2025"
+  authors: "Perramon-Malavez A, Coma E, Mendez-Boo L, Hermosilla E, Basile L, et al."
+  venue: "Euro Surveill"
+  year: 2026
+  doi: "10.2807/1560-7917.ES.2026.31.38.2600065"
+  featured: true
+- title: "Seasonal Dynamics of Pediatric Herpangina and Hand, Foot, and Mouth Disease in Catalonia, Spain (2014-2025): A Primary Care-based Epidemiologic Study"
+  authors: "de Rioja VL, Dantas A, Coma E, Andrés C, Vila J, Perramon-Malavez A, et al."
+  venue: "Pediatr Infect Dis J"
+  year: 2026
+  doi: "10.1097/INF.0000000000005377"
+- title: "Scabies diagnoses in Catalonia during and after the COVID-19 pandemic: a primary care time-series analysis"
+  authors: "Mora N, Méndez-Boo L, Perramón-Malavez A, Guiriguet C, Hermosilla E, et al."
+  venue: "Gac Sanit"
+  year: 2026
+  doi: "10.1016/j.gaceta.2026.102637"
+- title: "A versatile distance-based approach for gene expression selection across diverse biological systems"
+  authors: "Ye Q, Macedo R, Martinez-Verbo L, Plekaviciute V, Vazquez Navarro J, Perramon-Malavez A, et al."
+  venue: "Front Immunol"
+  year: 2026
+  doi: "10.3389/fimmu.2026.1843796"
+- title: "Real-world impact of nirsevimab immunisation and maternal RSV vaccination against respiratory disease on emergency department attendances and admissions: a multinational retrospective analysis"
+  authors: "Perramon-Malavez A, Chiaretti A, Coma E, Craiu M, Foster S, et al."
+  venue: "Lancet Reg Health Eur"
+  year: 2026
+  doi: "10.1016/j.lanepe.2026.101597"
+  featured: true
+- title: "The value of primary care networks for molecular surveillance of paediatric respiratory infections"
+  authors: "Andrés C, Creus-Costa A, Perramon-Malavez A, Vila J, Nadal-Barón P, et al."
+  venue: "Eur J Clin Microbiol Infect Dis"
+  year: 2026
+  doi: "10.1007/s10096-025-05353-9"
+- title: "Real-time prediction of influenza and respiratory syncytial virus epidemics in primary care using the Gompertz model"
+  authors: "Perramon-Malavez A, Ye Q, López D, Montañola-Sales C, Alonso S, et al."
+  venue: "Sci Rep"
+  year: 2026
+  doi: "10.1038/s41598-026-36519-w"
+  featured: true
+- title: "How a major discovery can become a public health failure when used subotptimally: lessons from early nirsevimab implementation"
+  authors: "Buonsenso D, Perramon-Malavez A, Morello R, Gentili C, Bellorofonte M, Soriano-Arandes A"
+  venue: "Ital J Pediatr"
+  year: 2025
+  doi: "10.1186/s13052-025-02147-9"
+- title: "Impact of nirsevimab immunoprophylaxis on respiratory syncytial virus-related outcomes in hospital and primary care after two consecutive seasons: a population-based retrospective cohort study in infants in their second year of life in Catalonia, Spain"
+  authors: "Coma E, Martínez-Marcos M, Hermosilla E, Mendioroz J, Reñé A, Perramon-Malavez A, et al."
+  venue: "Eur J Pediatr"
+  year: 2025
+  doi: "10.1007/s00431-025-06440-x"
+- title: "Real-world impact of nirsevimab immunisation against respiratory disease on emergency department attendances and admissions among infants: a multinational retrospective analysis"
+  authors: "Perramon-Malavez A, Buonsenso D, Morello R, Coma E, Foster S, et al."
+  venue: "Lancet Reg Health Eur"
+  year: 2025
+  doi: "10.1016/j.lanepe.2025.101334"
+  featured: true
+- title: "Effectiveness of Nirsevimab Immunoprophylaxis Against Respiratory Syncytial Virus-related Outcomes in Hospital Care Settings: A Seasonal Cohort Study of Infants in Catalonia, Spain"
+  authors: "Perramon-Malavez A, Hermosilla E, Coma E, Fina F, Reñé A, et al."
+  venue: "Pediatr Infect Dis J"
+  year: 2025
+  doi: "10.1097/INF.0000000000004672"
+- title: "Implementing Symptom-Based Predictive Models for Early Diagnosis of Pediatric Respiratory Viral Infections"
+  authors: "Soriano-Arandes A, Andrés C, Perramon-Malavez A, Creus-Costa A, Gatell A, et al."
+  venue: "Viruses"
+  year: 2025
+  doi: "10.3390/v17040546"
+- title: "Early Experience on Universal Prophylaxis in Infants against Respiratory Syncytial Virus: Facts and Expectations"
+  authors: "Soriano-Arandes A, Creus-Costa A, Perramon-Malavez A, Andrés C, Vila J, et al."
+  venue: "Semin Respir Crit Care Med"
+  year: 2025
+  doi: "10.1055/a-2531-0968"
+- title: "Respiratory Viral Coinfections in Pediatric Patients in the Primary Care Setting: A Multicenter Prospective Study Within the COPEDICAT Network"
+  authors: "Andrés C, Perramon-Malavez A, Creus-Costa A, Gatell A, Martín-Martín R, et al."
+  venue: "J Infect Dis"
   year: 2024
-  doi: "10.0000/placeholder"
-  featured: true
-- title: "Title of your second paper"
-  authors: "Perramon-Malavez A, Co-author B"
-  venue: "Journal Name"
-  year: 2023
-  doi: "10.0000/placeholder2"
-  featured: true
-- title: "An older paper"
-  authors: "Perramon-Malavez A, et al."
-  venue: "Journal Name"
-  year: 2022
-  doi: "10.0000/placeholder3"
+  doi: "10.1093/infdis/jiae279"
+- title: "Residential relocation and changes in patterns of environmental exposures by health determinants among children and adolescents in Catalonia, Spain"
+  authors: "Pistillo A, Warkentin S, Abellan A, de Bont J, Ranger T, Perramon-Malavez A, et al."
+  venue: "Environ Res"
+  year: 2024
+  doi: "10.1016/j.envres.2024.120152"
+- title: "Introduction of nirsevimab in Catalonia, Spain: description of the incidence of bronchiolitis and respiratory syncytial virus in the 2023/2024 season"
+  authors: "Perramon-Malavez A, de Rioja VL, Coma E, Hermosilla E, Fina F, et al."
+  venue: "Eur J Pediatr"
+  year: 2024
+  doi: "10.1007/s00431-024-05779-x"
+- title: "Socioeconomic inequalities in COVID-19 infection and vaccine uptake among children and adolescents in Catalonia, Spain: a population-based cohort study"
+  authors: "López-Sánchez I, Perramon-Malavez A, Soriano-Arandes A, Prats C, Duarte-Salles T, et al."
+  venue: "Front Pediatr"
+  year: 2024
+  doi: "10.3389/fped.2024.1466884"
+- title: "Effectiveness of nirsevimab immunoprophylaxis against respiratory syncytial virus-related outcomes in hospital and primary care settings: a retrospective cohort study in infants in Catalonia (Spain)"
+  authors: "Coma E, Martinez-Marcos M, Hermosilla E, Mendioroz J, Reñé A, Perramon-Malavez A, et al."
+  venue: "Arch Dis Child"
+  year: 2024
+  doi: "10.1136/archdischild-2024-327153"
+- title: "Mathematical modeling of SARS-CoV-2 variant substitutions in European countries: transmission dynamics and epidemiological insights"
+  authors: "de Rioja VL, Perramon-Malavez A, Alonso S, Andrés C, Antón A, et al."
+  venue: "Front Public Health"
+  year: 2024
+  doi: "10.3389/fpubh.2024.1339267"
+- title: "Country-report pattern corrections of new cases allow accurate 2-week predictions of COVID-19 evolution with the Gompertz model"
+  authors: "Villanueva I, Conesa D, Català M, López Cano C, Perramon-Malavez A, et al."
+  venue: "Sci Rep"
+  year: 2024
+  doi: "10.1038/s41598-024-61233-w"
