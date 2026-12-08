@@ -1,13 +1,18 @@
-# type: Oral / Poster / Invited / Teaching.  slides: link or /assets/slides/file.pdf (optional)
-- title: "Title of your talk"
-  event: "Conference or seminar name"
-  location: "City, Country"
-  date: 2025-06-10
-  type: Oral
-  slides: ""
-- title: "Title of a poster"
-  event: "Another event"
-  location: "Barcelona, Spain"
-  date: 2023-09-14
-  type: Poster
-  slides: ""
+# upcoming: true -> shown under "New events". Optional fields: time, location, type (Oral/Poster/Invited), note, link, slides.
+# When an event has passed, delete "upcoming: true" (and "time"/"note" if you like) and it moves to "Past relevant conferences".
+- title: "Ciència entre amigues"
+  event: "Cycle of monthly science talks for women, La Lleialtat Santsenca"
+  location: "Carrer d'Olzinelles 31, Barcelona"
+  date: 2027-01-14
+  time: "18:30"
+  upcoming: true
+  note: "Talk title to be confirmed."
+- title: "The effect of the first nirsevimab immunisation campaign in the respiratory syncytial virus community incidence in Catalonia, Spain"
+  event: "42nd Annual Meeting of the European Society of Paediatric Infectious Diseases (ESPID)"
+  date: 2024-05-22
+- title: "Changes in environmental and socioeconomic determinants of child health: a descriptive analysis of spatiotemporal movement patterns of 237,316 children"
+  event: "2024 Planetary Health Summit & 6th Annual Meeting"
+  date: 2024-04-17
+- title: "Epidemiological characterization and modelling for short-term prediction of bronchiolitis in Catalonia, Spain"
+  event: "RSVVW'23: A Global Conference on Novel RSV Preventive and Therapeutic Interventions"
+  date: 2023-02-22

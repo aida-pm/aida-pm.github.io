@@ -7,7 +7,7 @@ title: Home
   <div>
     <p class="eyebrow">Welcome</p>
     <h1>Hi, I'm Aida.</h1>
-    <p class="tagline">Physics engineer with a touch of (pharmaco)epidemiology. Postdoc at Erasmus MC, {{ site.location }}.</p>
+    <p class="tagline">Physicist-turned-epidemiologist. Postdoctoral researcher at Erasmus MC, Rotterdam, working on causal inference and real-world evidence.</p>
     <div class="btns">
       <a class="btn primary" href="{{ '/research/' | relative_url }}">My research</a>
       <a class="btn" href="https://orcid.org/{{ site.orcid }}">ORCID</a>
@@ -19,21 +19,24 @@ title: Home
 
 ## About
 
-I am a postdoctoral researcher at Erasmus MC, working on real-world evidence generation for medicine and medical device evaluation across Europe within the [GREG project](https://ihi-greg.eu/project/). I did my PhD in Applied and Computational Physics with the BIOCOM-SC group at the Universitat Politècnica de Catalunya, modelling how SARS-CoV-2 affected children and reshaped the dynamics of other respiratory viruses, in collaboration with the paediatric group COPEDICAT. Along the way I stumbled into the causal world of pharmacoepidemiology.
+I have a PhD (cum laude) in Applied and Computational Physics and a multidisciplinary background in bioinformatics and biostatistics. My research spans public health, from epidemiological modelling and forecasting to causal inference and real-world evidence generation. As a postdoctoral researcher at Erasmus MC, I work on methodological causal inference within the [IHI-GREG project](https://ihi-greg.eu/project/), generating real-world evidence for medicine and medical device evaluation across Europe.
 
-I love science communication, teaching and writing. Outside the office I usually have a book, or a pencil and a notebook for poems and stories, in hand.
+During my PhD with the BIOCOM-SC group at the Universitat Politècnica de Catalunya, I studied paediatric respiratory viruses in Catalonia, from epidemic forecasting to the effectiveness of immunisation programmes. I love science communication, teaching and writing, and outside the office you will usually find me with a book, or a pencil and a notebook for poems and stories.
 
 <div class="chips">
-  <span class="chip">Infectious disease modelling</span><span class="chip">Pharmacoepidemiology</span>
-  <span class="chip">Real-world evidence</span><span class="chip">Paediatric public health</span><span class="chip">Causal inference</span>
+  <span class="chip">Causal inference</span><span class="chip">Real-world evidence</span><span class="chip">Infectious disease modelling</span>
+  <span class="chip">Pharmacoepidemiology</span><span class="chip">Paediatric public health</span>
 </div>
 
-## Academic background
+## Experience and education
 
 <ul class="timeline">
-  <li><span class="when">2025 – now</span><span><strong>Postdoctoral researcher</strong>, Erasmus MC, Rotterdam</span></li>
-  <li><span class="when">2020 – 2025</span><span><strong>PhD, Applied and Computational Physics</strong>, UPC Barcelona (BIOCOM-SC). Supervisors: Clara Prats and Antoni Soriano-Arandes; defended July 2025</span></li>
-  <li><span class="when">Before</span><span><strong>Degree in Physics Engineering</strong>, UPC Barcelona</span></li>
+  <li><span class="when">Dec 2025 – now</span><span><strong>Postdoctoral researcher</strong>, Erasmus MC, Rotterdam (IHI-GREG)</span></li>
+  <li><span class="when">Jun – Nov 2025</span><span><strong>Data scientist</strong>, Catalan Healthcare Institute (ICS), Barcelona</span></li>
+  <li><span class="when">2021 – 2025</span><span><strong>PhD cum laude, Applied and Computational Physics</strong>, UPC Barcelona (BIOCOM-SC). Supervisors: Clara Prats and Antoni Soriano-Arandes; defended July 2025</span></li>
+  <li><span class="when">2025</span><span><strong>MSc Bioinformatics and Biostatistics</strong>, UB and UOC</span></li>
+  <li><span class="when">2021</span><span><strong>MSc Computational Biomedical Engineering</strong>, UPF</span></li>
+  <li><span class="when">2020</span><span><strong>BSc Engineering Physics</strong>, UPC</span></li>
 </ul>
 
 <div class="section-head"><h2>Selected publications</h2><a href="{{ '/research/' | relative_url }}">All publications →</a></div>
