@@ -19,7 +19,7 @@ title: Home
 
 ## About
 
-I have a PhD (cum laude) in Applied and Computational Physics and a multidisciplinary background in bioinformatics and biostatistics. My research spans public health, from epidemiological modelling and forecasting to causal inference and real-world evidence generation. As a postdoctoral researcher at Erasmus MC, I work on methodological causal inference within the [IHI-GREG project](https://ihi-greg.eu/project/), generating real-world evidence for medicine and medical device evaluation across Europe.
+I have a PhD in Applied and Computational Physics and a multidisciplinary background in bioinformatics and biostatistics. My research spans public health, from epidemiological modelling and forecasting to causal inference and real-world evidence generation. As a postdoctoral researcher at Erasmus MC, I work on methodological causal inference within the [IHI-GREG project](https://ihi-greg.eu/project/), generating real-world evidence for medicine and medical device evaluation across Europe.
 
 During my PhD with the BIOCOM-SC group at the Universitat Politècnica de Catalunya, I studied paediatric respiratory viruses in Catalonia, from epidemic forecasting to the effectiveness of immunisation programmes. I love science communication, teaching and writing, and outside the office you will usually find me with a book, or a pencil and a notebook for poems and stories.
 
